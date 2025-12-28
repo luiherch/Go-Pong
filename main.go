@@ -148,6 +148,7 @@ func NewGame() Game {
 func main() {
 	ebiten.SetWindowSize(screenWidth, screenHeight)
 	ebiten.SetWindowTitle("Pong")
+	ebiten.SetTPS(60)
 
 	g := NewGame()
 	if err := ebiten.RunGame(&g); err != nil {
