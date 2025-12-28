@@ -127,8 +127,8 @@ func NewGame() Game {
 		opt:   &ebiten.DrawImageOptions{},
 		score: 0,
 	}
-	p1.opt.GeoM.Translate(10, 0)
-	p2.opt.GeoM.Translate(620, 0)
+	p1.opt.GeoM.Translate(10, 205)
+	p2.opt.GeoM.Translate(620, 205)
 	p1.img.Fill(color.White)
 	p2.img.Fill(color.White)
 	ball := &Ball{
